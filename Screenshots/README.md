@@ -1,3 +1,5 @@
 # Screenshots and evidence
 
-This folder is reserved for genuine screenshots captured from the student's own Linux terminal, GitHub profile, and LinkedIn profile. No screenshots are included yet because this environment has no Linux/WSL terminal, and the GitHub username/account session is not available. Add the real captures here after completing those steps; do not use mockups as profile evidence.
+No screenshots are included yet. Capture genuine images from your own GitHub and LinkedIn profile pages and, if possible, from a Linux terminal showing the shell scripts and command outputs. Save the original captures in this folder. Do not use mockups or generated profile images as evidence.
+
+The GitHub profile and public site are now live. Linux shell execution is still pending because this workstation has no Bash or WSL installation.
