@@ -1,25 +1,32 @@
 # DeveloperPortfolio
 
-A semester-one developer ecosystem portfolio by **Maulik Meeth**, documenting Linux concepts, shell automation, REST API work, and career planning.
+A beginner developer ecosystem portfolio by **Maulik Meeth**, BCA (Artificial Intelligence & Data Science) student at K.R. Mangalam University (2026–2030 cohort).
 
-## Sections
+## Visit
+
+- [Open the portfolio website](index.html)
+- [Connect on LinkedIn](https://in.linkedin.com/in/maulik-meeth-20296a25b)
+- GitHub profile: pending username confirmation
+
+## Portfolio sections
 
 - [Linux system profile and command evidence](Linux/system_profile.md)
 - [Bash automation scripts](ShellScripts/)
 - [API responses and notes](API/api_summary.md)
-- [Career roadmap and resume](Portfolio/)
-- [Portfolio website](index.html)
+- [Learning roadmap and resume](Portfolio/)
+- [Responsive portfolio website](index.html)
 - [Screenshots and evidence](Screenshots/)
 
-## Profile links
+## Environment notes
 
-- GitHub: pending account username confirmation
-- [LinkedIn](https://in.linkedin.com/in/maulik-meeth-20296a25b)
+Prepared on a Windows workstation. Linux-only outputs and Bash execution are identified as unavailable, not simulated. No profile screenshots are fabricated. The GitHub username is needed to fetch the personal profile response, add the GitHub links, capture the real profile screenshot, and publish the repository. The LinkedIn link above points to the public profile.
 
-## Environment and evidence notes
+## Run the scripts on Linux or WSL
 
-This project was prepared on Windows 11 PowerShell. Linux-only commands (`lscpu`, `free`, `lsblk`, `uname`, `ps aux`, and `df -h`) and Bash execution are not available in this environment. The Linux evidence file records this limitation and includes equivalent Windows system facts where obtainable. No screenshots are fabricated. GitHub profile API data, profile screenshots, and publishing require the account username and authenticated GitHub access.
+```bash
+chmod +x ShellScripts/sysinfo.sh ShellScripts/backup.sh
+./ShellScripts/sysinfo.sh
+./ShellScripts/backup.sh ./Linux
+```
 
-## Local preview
-
-Open `index.html` in a browser. To run the Bash scripts, use a Linux system or WSL and follow [ShellScripts/README.md](ShellScripts/README.md).
+See [ShellScripts/README.md](ShellScripts/README.md) for details.
