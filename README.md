@@ -4,7 +4,7 @@ A beginner developer ecosystem portfolio by **Maulik Meeth**, BCA (Artificial In
 
 ## Visit
 
-- [Open the portfolio website](index.html)
+- [View the live portfolio website](https://maulik-spec.github.io/DeveloperPortfolio/)`r`n- [Open the portfolio website source](index.html)
 - [Connect on LinkedIn](https://in.linkedin.com/in/maulik-meeth-20296a25b)
 - [GitHub](https://github.com/maulik-spec)
 
@@ -30,4 +30,5 @@ chmod +x ShellScripts/sysinfo.sh ShellScripts/backup.sh
 ```
 
 See [ShellScripts/README.md](ShellScripts/README.md) for details.
+
 
