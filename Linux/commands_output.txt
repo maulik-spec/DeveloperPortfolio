@@ -1,0 +1,11 @@
+DeveloperPortfolio Q1 evidence capture
+Captured: 2026-12-06 10:22:00 +05:30
+Host: Windows PowerShell; WSL not installed; system hardware queries restricted.
+
+[lscpu] UNAVAILABLE: Linux-only command.
+[free -h] UNAVAILABLE: Linux-only command. RAM statistics unavailable in this restricted session.
+[lsblk] UNAVAILABLE: Linux-only command. C: volume total=226.1 GB; available=42.3 GB; media type unavailable.
+[uname -a] UNAVAILABLE: Linux-only command. Windows version=10.0.26300.0.
+[ls -la ~] UNAVAILABLE: Bash command; PowerShell Get-ChildItem -Force equivalent not captured as Linux output.
+[ps aux | head -10] UNAVAILABLE: Linux process format; use PowerShell Get-Process on this host.
+[df -h] UNAVAILABLE: Linux command; C: volume total=226.1 GB, available=42.3 GB.
