@@ -15,12 +15,12 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 6 0 obj
-<< /Length 1928 >>
+<< /Length 1858 >>
 stream
 BT /F1 23 Tf 54 740 Td (MAULIK MEETH) Tj ET
 BT /F1 11 Tf 54 709 Td (BCA \(AI & Data Science\) Student | Developer Portfolio) Tj ET
 BT /F1 9 Tf 54 690 Td (LinkedIn: linkedin.com/in/maulik-meeth-20296a25b) Tj ET
-BT /F1 9 Tf 54 673 Td (GitHub: profile URL pending account username confirmation) Tj ET
+BT /F1 9 Tf 54 673 Td (GitHub: github.com/maulik-spec) Tj ET
 BT /F2 12 Tf 54 647 Td (PROFILE) Tj ET
 BT /F1 10 Tf 54 622 Td (First-year student building practical foundations in software, APIs, Git,) Tj ET
 BT /F1 10 Tf 54 604 Td (automation, and web development through coursework and portfolio projects.) Tj ET
@@ -33,9 +33,9 @@ BT /F1 10 Tf 54 465 Td (REST APIs and JSON | HTML | PowerShell system exploratio
 BT /F2 12 Tf 54 438 Td (PROJECT) Tj ET
 BT /F1 10 Tf 54 413 Td (DeveloperPortfolio - capstone documenting system evidence, shell automation,) Tj ET
 BT /F1 10 Tf 54 395 Td (API interaction, a career roadmap, and a static portfolio site.) Tj ET
-BT /F1 9 Tf 54 377 Td (Repository URL: to be added after GitHub account confirmation and publishing.) Tj ET
+BT /F1 9 Tf 54 377 Td (GitHub: github.com/maulik-spec/DeveloperPortfolio) Tj ET
 BT /F1 9 Tf 54 360 Td (Selected coursework artifact | Project links and public API evidence included) Tj ET
-BT /F1 9 Tf 54 343 Td (in the repository when published.) Tj ET
+BT /F1 9 Tf 54 343 Td (in the repository.) Tj ET
 BT /F2 12 Tf 54 317 Td (CAREER DEVELOPMENT) Tj ET
 BT /F1 10 Tf 54 292 Td (Semester roadmap: data structures, databases, web fundamentals, then a) Tj ET
 BT /F1 10 Tf 54 274 Td (proposed full-stack learning track. Planned certification: freeCodeCamp) Tj ET
@@ -55,5 +55,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-2375
+2305
 %%EOF

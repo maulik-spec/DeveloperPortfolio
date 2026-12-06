@@ -5,7 +5,7 @@ A REST API exposes resources over HTTP using predictable URLs and standard reque
 ## Responses captured
 
 - JSONPlaceholder posts: HTTP 200; 100 records saved in `sample_posts.json` and the count is recorded in `sample_posts_count.txt`.
-- GitHub profile: not yet fetched. The exact GitHub username is required to request `/users/{username}`; no profile identity has been guessed. Run `python API/fetch_api_data.py <github-username>` after supplying it.
+- GitHub profile: HTTP 200 for `maulik-spec`; `github_profile.json` contains the real public response. The extracted fields currently show display name Maulik Meeth, 8 public repositories, 0 followers, and the account creation timestamp.
 
 HTTP 200 means the request succeeded. HTTP 404 means the requested resource was not found at that URL.
 
@@ -21,3 +21,4 @@ jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'
 curl https://jsonplaceholder.typicode.com/posts > API/sample_posts.json
 jq length API/sample_posts.json
 ```
+

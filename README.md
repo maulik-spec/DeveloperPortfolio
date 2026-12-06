@@ -6,7 +6,7 @@ A beginner developer ecosystem portfolio by **Maulik Meeth**, BCA (Artificial In
 
 - [Open the portfolio website](index.html)
 - [Connect on LinkedIn](https://in.linkedin.com/in/maulik-meeth-20296a25b)
-- GitHub profile: pending username confirmation
+- [GitHub](https://github.com/maulik-spec)
 
 ## Portfolio sections
 
@@ -30,3 +30,4 @@ chmod +x ShellScripts/sysinfo.sh ShellScripts/backup.sh
 ```
 
 See [ShellScripts/README.md](ShellScripts/README.md) for details.
+
