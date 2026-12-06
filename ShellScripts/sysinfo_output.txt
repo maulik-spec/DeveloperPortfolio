@@ -1,0 +1,4 @@
+Execution status: NOT RUN
+Reason: This session is Windows PowerShell; Bash and WSL are unavailable.
+Required follow-up on Linux/WSL: chmod +x ShellScripts/sysinfo.sh ShellScripts/backup.sh, then run sysinfo.sh and backup.sh against an existing folder.
+No execution success is claimed.
